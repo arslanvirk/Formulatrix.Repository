@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36705.20 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Formulatrix.Repository", "Formulatrix.Repository.csproj", "{19879EA8-7FBB-4A0D-93DB-AAFBC916E2BB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DemoApp", "..\DemoApp\DemoApp.csproj", "{54775469-4C68-4A61-A7CD-07D763A59F00}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{19879EA8-7FBB-4A0D-93DB-AAFBC916E2BB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{19879EA8-7FBB-4A0D-93DB-AAFBC916E2BB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{19879EA8-7FBB-4A0D-93DB-AAFBC916E2BB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{19879EA8-7FBB-4A0D-93DB-AAFBC916E2BB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{54775469-4C68-4A61-A7CD-07D763A59F00}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{54775469-4C68-4A61-A7CD-07D763A59F00}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{54775469-4C68-4A61-A7CD-07D763A59F00}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{54775469-4C68-4A61-A7CD-07D763A59F00}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FE46D59F-D6EE-40C9-B600-3B6F93307E65}
+	EndGlobalSection
+EndGlobal
